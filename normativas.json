@@ -254,6 +254,22 @@
     "riesgo_adicional": "Si no se retira en plazo, el Ayuntamiento puede hacerlo a costa de los propietarios o poner hasta diez multas coercitivas, de hasta el 10 % del valor de la obra cada una (art. 13)."
   },
   {
+    "codigo_norma": "CALDERAS-NAVARRA-LF-4-2022-ART-38-4",
+    "nombre_inspeccion": "Rendimiento mínimo de la caldera central: 85 % en 2030 (Navarra)",
+    "tipo_inspeccion": "REVISION",
+    "ccaa": [
+      "NAVARRA"
+    ],
+    "municipio": null,
+    "periodicidad_meses": null,
+    "normativa_referencia": "Ley Foral 4/2022, de cambio climático y transición energética (Navarra)",
+    "articulo": "Art. 38.4; arts. 86 a 89 (régimen sancionador)",
+    "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-6402#a3-10",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Una caldera por debajo del rendimiento mínimo incumple la ley foral mientras siga así (desde 2025 con menos del 80 %; desde 2030 con menos del 85 %)."
+  },
+  {
     "codigo_norma": "CANARIAS-AGUA-ANTERIOR-2011-REVISION-5A",
     "nombre_inspeccion": "Revisión de las instalaciones de agua (cada 5 años, instalaciones de 1996 a julio de 2011)",
     "tipo_inspeccion": "REVISION",
@@ -446,6 +462,38 @@
     "riesgo_adicional": "Defectos eléctricos sin detectar en las instalaciones comunes. Si la inspección detecta un defecto grave (o uno leve de la inspección anterior sin corregir), el organismo de control fija un plazo de hasta 6 meses para corregirlo; si no se corrige, envía el certificado negativo a la comunidad autónoma, y si hay un defecto muy grave lo envía de inmediato (ITC-BT-05, 5.2.2 y 5.2.3)."
   },
   {
+    "codigo_norma": "DEC-192-2023-CAT-BT-CONTRATO-ALUMBRADO-EXT",
+    "nombre_inspeccion": "Contrato de mantenimiento de baja tensión con empresa mantenedora: alumbrado exterior (Cataluña, más de 5 kW)",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "CATALUNA"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "Decret 192/2023 de seguretat industrial de Catalunya, ITA-12 (baixa tensió)",
+    "articulo": "ITA-12, arts. 3.3.g y 16.5, del annex 2, y disp. transitoria sexta del D 192/2023",
+    "url_oficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=1998879&type=01",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin empresa que la mantenga, nadie revisa la instalación entre inspecciones, y no tener el contrato obligatorio es una infracción grave (Ley 21/1992, art. 31.2.d; en Cataluña, Llei 9/2014, art. 26.3.f)."
+  },
+  {
+    "codigo_norma": "DEC-192-2023-CAT-BT-CONTRATO-FOTOVOLTAICA",
+    "nombre_inspeccion": "Contrato de mantenimiento de baja tensión con empresa mantenedora: placas solares de autoconsumo sin excedentes (Cataluña, más de 10 kW)",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "CATALUNA"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "Decret 192/2023 de seguretat industrial de Catalunya, ITA-12 (baixa tensió)",
+    "articulo": "ITA-12, arts. 1.1, 2, 3.2.a y 16.5, del annex 2, y disp. transitoria sexta del D 192/2023; ITC-BT-04, 3.1, grupo c",
+    "url_oficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=1998879&type=01",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin empresa que la mantenga, nadie revisa la instalación entre inspecciones, y no tener el contrato obligatorio es una infracción grave (Ley 21/1992, art. 31.2.d; en Cataluña, Llei 9/2014, art. 26.3.f)."
+  },
+  {
     "codigo_norma": "DEC-192-2023-CAT-BT-CONTRATO-GARAJE",
     "nombre_inspeccion": "Contrato de mantenimiento de baja tensión del garaje con empresa mantenedora (25 plazas o más)",
     "tipo_inspeccion": "MANTENIMIENTO",
@@ -510,6 +558,22 @@
     "riesgo_adicional": "Sin empresa mantenedora, nadie revisa la instalación eléctrica de la piscina, una zona con agua, entre inspecciones. Y el organismo de control califica como defecto grave la falta de la documentación técnica obligatoria, de la que forma parte el contrato (ITA-12, 6.2.h y 8.2)."
   },
   {
+    "codigo_norma": "DEC-192-2023-CAT-BT-CONTRATO-RECARGA-VE",
+    "nombre_inspeccion": "Contrato de mantenimiento de baja tensión con empresa mantenedora: recarga del vehículo eléctrico (Cataluña, si necesitó proyecto)",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "CATALUNA"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "Decret 192/2023 de seguretat industrial de Catalunya, ITA-12 (baixa tensió)",
+    "articulo": "ITA-12, arts. 3.3.i y 16.5, del annex 2, y disp. transitoria sexta del D 192/2023",
+    "url_oficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=1998879&type=01",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin empresa que la mantenga, nadie revisa la instalación entre inspecciones, y no tener el contrato obligatorio es una infracción grave (Ley 21/1992, art. 31.2.d; en Cataluña, Llei 9/2014, art. 26.3.f)."
+  },
+  {
     "codigo_norma": "DEC-192-2023-CAT-BT-ENLLAC-OCA-10A",
     "nombre_inspeccion": "Inspección periódica OCA baja tensión: instalación de enlace hasta el cuadro de cada vivienda, local y servicios comunes (20 suministros o más, cada 10 años)",
     "tipo_inspeccion": "OCA",
@@ -556,6 +620,22 @@
     "sancion_min_eur": 150,
     "sancion_max_eur": 6000,
     "riesgo_adicional": "Si el informe es desfavorable y las obras no se hacen en plazo, el ayuntamiento, además de sancionar, puede mandar hacerlas (orden de ejecución; art. 233 del TROTU y art. 9.4 del Decreto 29/2017). Si no se cumple: multa del 5 % al 20 % del presupuesto de las obras (art. 251.1 TROTU), además de hasta diez multas coercitivas (se repiten para forzar a cumplir; art. 233.3)."
+  },
+  {
+    "codigo_norma": "DEC-37-2025-ANDALUCIA-ALUMBRADO-REORIENTAR",
+    "nombre_inspeccion": "Reorientar las luminarias del alumbrado exterior que emiten luz hacia arriba (Andalucía, una vez)",
+    "tipo_inspeccion": "REVISION",
+    "ccaa": [
+      "ANDALUCIA"
+    ],
+    "municipio": null,
+    "periodicidad_meses": null,
+    "normativa_referencia": "Decreto 37/2025, de 11 de febrero, Reglamento de protección frente a la contaminación lumínica en Andalucía",
+    "articulo": "Disposición transitoria primera, 4; arts. 2.1 y 3.f; Ley 2/2026, arts. 170 y 171",
+    "url_oficial": "https://www.juntadeandalucia.es/boja/2025/31/BOJA25-031-00025-2030-01_00315639.pdf",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "No reorientar en plazo es una infracción de la ley andaluza de gestión ambiental, que sanciona el ayuntamiento (Ley 2/2026, arts. 171 y 188.4.b)."
   },
   {
     "codigo_norma": "DEC-485-2019-AND-PISCINA-ANUAL",
@@ -1129,6 +1209,22 @@
     "riesgo_adicional": "Si no se presenta tras el requerimiento y la Gerencia de Urbanismo dicta una orden de ejecución para garantizar el deber de conservación (art. 5.6 de la ordenanza), incumplirla puede ser infracción grave, de 3.000 a 29.999 € (arts. 161.3.g y 162.1.b LISTA). Si la inspección señala obras y no se hacen, puede ser infracción grave por incumplir el deber de conservación, de 3.000 a 29.999 € (arts. 161.3.f y 162.1.b LISTA). Incumplir una orden de ejecución (el ayuntamiento manda hacer las obras) es grave (art. 161.3.g) y, si hay peligro para la seguridad o la salud, muy grave, de 30.000 a 120.000 € (arts. 161.4.e y 162.1.c). Esas multas pueden subir según el valor de las obras ejecutadas, los terrenos o los daños (art. 162.1). Además, hasta diez multas coercitivas (se repiten para forzar a cumplir) de 600 a 5.000 € cada una y ejecución subsidiaria (el ayuntamiento las hace y las cobra a los propietarios; art. 144.2)."
   },
   {
+    "codigo_norma": "ORD-04-11-2004-PV-GLP-MANT-ANUAL",
+    "nombre_inspeccion": "Mantenimiento del depósito de propano (GLP) por la empresa mantenedora, con al menos una visita al año (País Vasco)",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "PAIS_VASCO"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "Orden de 4 de noviembre de 2004 del País Vasco (inspecciones periódicas y mantenimiento de los almacenamientos de GLP en depósitos fijos), modificada por la Orden de 8 de octubre de 2007",
+    "articulo": "Arts. 11 y 12.h; anexo V",
+    "url_oficial": "https://www.euskadi.eus/bopv2/datos/2005/02/0500717a.pdf",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin la visita anual, una fuga, la corrosión o un fallo de la protección catódica (la que frena la corrosión del depósito) pueden pasar desapercibidos; la inspección siguiente anota la falta de visitas como deficiencia leve."
+  },
+  {
     "codigo_norma": "ORD-11-09-2003-MURCIA-BT-MANT-GARAJE",
     "nombre_inspeccion": "Mantenimiento eléctrico del garaje por instalador autorizado (25 plazas o más; revisión cada 6 meses)",
     "tipo_inspeccion": "MANTENIMIENTO",
@@ -1177,6 +1273,22 @@
     "riesgo_adicional": "Riesgo eléctrico en una zona con agua."
   },
   {
+    "codigo_norma": "ORD-17-10-2003-CANTABRIA-BT-CONTRATO-ALUMBRADO-EXT",
+    "nombre_inspeccion": "Contrato de mantenimiento de baja tensión con instalador autorizado: alumbrado exterior (Cantabria, más de 5 kW)",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "CANTABRIA"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "Orden de 17 de octubre de 2003 de la Consejería de Industria, Trabajo y Desarrollo Tecnológico de Cantabria (instrucciones para aplicar el REBT) + RD 842/2002 REBT, ITC-BT-05",
+    "articulo": "Orden de 17/10/2003, arts. 2.2 y 12.3; ITC-BT-05, apdos. 4.1.g y 4.2",
+    "url_oficial": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=57036",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin empresa que la mantenga, nadie revisa la instalación entre inspecciones, y no tener el contrato obligatorio es una infracción grave (Ley 21/1992, art. 31.2.d; en Cataluña, Llei 9/2014, art. 26.3.f)."
+  },
+  {
     "codigo_norma": "ORD-17-10-2003-CANTABRIA-BT-CONTRATO-GARAJE",
     "nombre_inspeccion": "Contrato de mantenimiento de baja tensión con instalador autorizado: garaje (25 plazas o más)",
     "tipo_inspeccion": "MANTENIMIENTO",
@@ -1223,6 +1335,22 @@
     "sancion_min_eur": null,
     "sancion_max_eur": 6000000,
     "riesgo_adicional": "Sin instalador que la mantenga, nadie revisa la instalación de la piscina, una zona con agua, entre inspecciones."
+  },
+  {
+    "codigo_norma": "ORD-17-10-2003-CANTABRIA-BT-CONTRATO-RECARGA-VE",
+    "nombre_inspeccion": "Contrato de mantenimiento de baja tensión con instalador autorizado: recarga del vehículo eléctrico (Cantabria, si necesitó proyecto)",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "CANTABRIA"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "Orden de 17 de octubre de 2003 de la Consejería de Industria, Trabajo y Desarrollo Tecnológico de Cantabria (instrucciones para aplicar el REBT) + RD 842/2002 REBT, ITC-BT-05",
+    "articulo": "Orden de 17/10/2003, arts. 2.2 y 12.3; ITC-BT-05, apdos. 4.1.h y 4.2",
+    "url_oficial": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=57036",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin empresa que la mantenga, nadie revisa la instalación entre inspecciones, y no tener el contrato obligatorio es una infracción grave (Ley 21/1992, art. 31.2.d; en Cataluña, Llei 9/2014, art. 26.3.f)."
   },
   {
     "codigo_norma": "ORD-17-10-2003-CANTABRIA-BT-CONTRATO-ZONAS-COMUNES",
@@ -1365,6 +1493,24 @@
     "sancion_min_eur": null,
     "sancion_max_eur": 750,
     "riesgo_adicional": "Si el Ayuntamiento pide la documentación y se presenta incompleta, defectuosa o fuera de plazo, es infracción grave, de 751 a 1.500 € (arts. 62.3.b.3 y 63.b); si no se presenta, muy grave, de 1.501 a 3.000 € (arts. 62.4.b.3 y 63.c)."
+  },
+  {
+    "codigo_norma": "ORD-GUADALAJARA-AGUA-ALJIBE-ANALISIS-TRIMESTRAL",
+    "nombre_inspeccion": "Análisis microbiológico del agua del aljibe cada tres meses (Guadalajara)",
+    "tipo_inspeccion": "REVISION",
+    "ccaa": [
+      "CASTILLA_LA_MANCHA"
+    ],
+    "municipio": [
+      "Guadalajara"
+    ],
+    "periodicidad_meses": 3,
+    "normativa_referencia": "Reglamento del Servicio de Abastecimiento de Agua Potable del municipio de Guadalajara (BOP de Guadalajara n.º 113, 19/09/2008)",
+    "articulo": "Arts. 15.2, 90, 91.4 y 95.2 del Reglamento del Servicio de Abastecimiento de Agua Potable de Guadalajara",
+    "url_oficial": "https://www.guadalajara.es/recursos/doc/portal/2017/08/29/reglamento-del-servicio-de-abastecimiento-de-agua-potable.pdf",
+    "sancion_min_eur": null,
+    "sancion_max_eur": 1500,
+    "riesgo_adicional": null
   },
   {
     "codigo_norma": "ORD-HUESCA-ITE-50A",
@@ -1558,6 +1704,24 @@
     "riesgo_adicional": "Si el informe sale desfavorable y obliga a hacer obras que se pueden autorizar, hay seis meses desde su presentación para iniciar la licencia o la comunicación previa (art. 8.1.A). Si el Ayuntamiento las ordena y no se cumple la orden, puede hacerlas a costa de la propiedad, dar un nuevo plazo, poner multas coercitivas (se repiten para forzar a cumplir) del 10 % del valor de las obras, con un mínimo de 600 € (art. 14 de la ordenanza; arts. 123.2 y 187.6.b de la ley de urbanismo balear, LUIB), o sacar a concurso la rehabilitación. No hacer en plazo las obras inmediatas o urgentes del informe es infracción muy grave de la Ley 5/2018 (art. 88.q), con multa de 30.001 a 90.000 € (art. 90.1.c)."
   },
   {
+    "codigo_norma": "ORD-TERUEL-EDIFICACION-HUMOS-LIMPIEZA-SEMESTRAL",
+    "nombre_inspeccion": "Limpieza semestral de los conductos de humos de la calefacción central (Teruel)",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "ARAGON"
+    ],
+    "municipio": [
+      "Teruel"
+    ],
+    "periodicidad_meses": 6,
+    "normativa_referencia": "Ordenanzas de la Edificación del Plan General de Ordenación Urbana de Teruel (1985), apdo. VII.1.9.1, en la redacción aprobada el 29/05/2001 (BOP de Teruel n.º 121, 26/06/2001)",
+    "articulo": "Apdo. VII.1.9.1 de las Ordenanzas de la Edificación del PGOU de Teruel; texto refundido de la Ley de Urbanismo de Aragón, arts. 277.c y 278.c.6.ª",
+    "url_oficial": "https://236ws.dpteruel.es/estatico/boletines/2001/26junio.pdf",
+    "sancion_min_eur": 600,
+    "sancion_max_eur": 6000,
+    "riesgo_adicional": null
+  },
+  {
     "codigo_norma": "ORD-TERUEL-IEE-50A",
     "nombre_inspeccion": "Informe de evaluación del edificio — Teruel (50 años)",
     "tipo_inspeccion": "ITE",
@@ -1586,9 +1750,9 @@
       "Zaragoza"
     ],
     "periodicidad_meses": 12,
-    "normativa_referencia": "Ordenanza municipal para la ecoeficiencia y la calidad de la gestión integral del agua de Zaragoza (BOPZ nº 29, 07/02/2011)",
+    "normativa_referencia": "Ordenanza municipal para la ecoeficiencia y la calidad en la gestión integral del agua de Zaragoza (BOPZ n.º 29, 07/02/2011; texto íntegro con sus modificaciones en el BOPZ n.º 283, 11/12/2013)",
     "articulo": "Arts. 28.2.b, 28.2.c, 28.3, 28.4, 107.1.d y 108.2",
-    "url_oficial": "https://bop.dpz.es/BOPZ/UploadServlet?ruta=Boletines%5C2011%5C29%5Cbop.pdf",
+    "url_oficial": "https://bop.dpz.es/BOPZ/boletinesAntiguos/2013/12/pdf/BOP1211.pdf",
     "sancion_min_eur": null,
     "sancion_max_eur": 750,
     "riesgo_adicional": "Un depósito abierto con fugas o mal cerrado puede contaminar el agua de consumo de todo el edificio."
@@ -2028,6 +2192,22 @@
     "riesgo_adicional": "La revisión certifica si la instalación cumple las condiciones reglamentarias o propone las medidas correctoras (RD 1699/2011, art. 10.6). Si la instalación supone un riesgo inminente para las personas, la distribuidora puede desconectarla de inmediato (art. 10.4)."
   },
   {
+    "codigo_norma": "RD-1890-2008-EA-INSPECCION-5A",
+    "nombre_inspeccion": "Inspección de eficiencia energética del alumbrado exterior por organismo de control (más de 5 kW)",
+    "tipo_inspeccion": "OCA",
+    "ccaa": [
+      "TODAS"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 60,
+    "normativa_referencia": "RD 1890/2008, Reglamento de eficiencia energética en instalaciones de alumbrado exterior (ITC-EA-05)",
+    "articulo": "RD 1890/2008, arts. 2.3, 13 y 16; ITC-EA-05, apdos. 2.1.d y 2.3",
+    "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Si la inspección encuentra un defecto grave, o uno leve que no se corrigió desde la anterior, la norma da como mucho 6 meses para corregirlo; si es muy grave, el certificado negativo va directamente a la Administración (ITC-EA-05, 2.3)."
+  },
+  {
     "codigo_norma": "RD-3-2023-ALJIBES-LIMPIEZA-ANUAL",
     "nombre_inspeccion": "Limpieza y desinfección del depósito de agua de consumo (aljibe)",
     "tipo_inspeccion": "MANTENIMIENTO",
@@ -2122,6 +2302,22 @@
     "sancion_min_eur": null,
     "sancion_max_eur": null,
     "riesgo_adicional": "Una arqueta o un colector atascados provocan olores y retornos de aguas residuales en las plantas bajas y el garaje."
+  },
+  {
+    "codigo_norma": "RD-337-2014-RAT-CT-CONTRATO-MANT",
+    "nombre_inspeccion": "Contrato de mantenimiento del centro de transformación con una empresa instaladora de alta tensión",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "TODAS"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "RD 337/2014 Reglamento de Alta Tensión (RAT)",
+    "articulo": "RD 337/2014 (RAT), art. 2.2 e ITC-RAT 22, apdo. 4",
+    "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6084",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin contrato en vigor, ninguna empresa responde de mantener el centro en el debido estado de conservación y funcionamiento, que es lo que la norma exige del contrato (ITC-RAT 22, 4)."
   },
   {
     "codigo_norma": "RD-337-2014-RAT-CT-OCA-3A",
@@ -2727,6 +2923,22 @@
     "riesgo_adicional": "Las señales deben indicar dónde están los equipos «aun en caso de fallo en el suministro del alumbrado normal» (anexo I, sección 2.ª); sucias, mal colocadas o sin luminosidad no cumplen esa función."
   },
   {
+    "codigo_norma": "RD-552-2019-RSIF-CONTRATO-NIVEL2",
+    "nombre_inspeccion": "Contrato de mantenimiento suscrito con una empresa habilitada (instalación frigorífica de nivel 2, o bomba de calor o enfriadora compacta de agua)",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "TODAS"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "RD 552/2019, Reglamento de seguridad para instalaciones frigoríficas (RSIF)",
+    "articulo": "RD 552/2019, arts. 8, 18.c y 18.p; IF-20, apdos. 4.2 y 5",
+    "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-15228",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin contrato, ninguna empresa se encarga del mantenimiento, las revisiones periódicas y los controles de fugas de la instalación, que la norma manda contratar (Reglamento de seguridad para instalaciones frigoríficas, art. 18.c)."
+  },
+  {
     "codigo_norma": "RD-552-2019-RSIF-IF14-INSPECCION-NIVEL2-10A",
     "nombre_inspeccion": "Inspección de la instalación frigorífica de nivel 2 por organismo de control cada 10 años",
     "tipo_inspeccion": "OCA",
@@ -2821,6 +3033,22 @@
     "sancion_min_eur": 0,
     "sancion_max_eur": 60000,
     "riesgo_adicional": "Un agua mal filtrada o sin desinfectante puede transmitir infecciones a los bañistas."
+  },
+  {
+    "codigo_norma": "RD-809-2021-REP-CALDERIN-EXAMEN-ANUAL",
+    "nombre_inspeccion": "Examen anual del calderín (depósito a presión) del grupo de presión, dentro de su mantenimiento",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "TODAS"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "RD 809/2021, Reglamento de equipos a presión (REP)",
+    "articulo": "RD 809/2021, REP, art. 9.5 (y 9.10)",
+    "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-16407",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin el examen anual, la corrosión, una fuga o una válvula de seguridad en mal estado pueden pasar desapercibidas: son puntos que el Reglamento de equipos a presión manda comprobar cada año (art. 9.5)."
   },
   {
     "codigo_norma": "RD-809-2021-REP-CALDERIN-NIVEL-A",
@@ -3138,6 +3366,22 @@
     "sancion_min_eur": null,
     "sancion_max_eur": 6000000,
     "riesgo_adicional": "Riesgo eléctrico en una zona con agua. Si la inspección detecta un defecto grave (o uno leve de la inspección anterior sin corregir), el organismo de control fija un plazo de hasta 6 meses para corregirlo; si no se corrige, envía el certificado negativo a la comunidad autónoma, y si hay un defecto muy grave lo envía de inmediato (ITC-BT-05, 5.2.2 y 5.2.3)."
+  },
+  {
+    "codigo_norma": "RD-919-2006-ICG03-GLP-CONTRATO-MANT",
+    "nombre_inspeccion": "Contrato de mantenimiento del depósito de propano con una empresa instaladora de gas",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "TODAS"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "RD 919/2006, Reglamento técnico de distribución y utilización de combustibles gaseosos (ITC-ICG 03)",
+    "articulo": "RD 919/2006, ITC-ICG 03, apdos. 6.1 y 7",
+    "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-15345#itcicg03",
+    "sancion_min_eur": null,
+    "sancion_max_eur": null,
+    "riesgo_adicional": "Sin contrato de mantenimiento en vigor, la norma considera que la instalación ha cesado en su actividad, y una instalación cesada debe retirarse de servicio, es decir, dejar de usarse (ITC-ICG 03, 7)."
   },
   {
     "codigo_norma": "RD-919-2006-ICG03-GLP-PRUEBA-PRESION-15A",
