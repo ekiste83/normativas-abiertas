@@ -11,18 +11,18 @@ consultar y filtrar en
 [fincasaldia.es/recursos/normativas-abiertas](https://fincasaldia.es/recursos/normativas-abiertas/).
 
 <!-- cifras:inicio -->
-**Última actualización de los datos:** 2026-11-23
+**Última actualización de los datos:** 2026-11-30
 
 | | Filas |
 |---|---:|
-| **Total** | **218** |
-| Ámbito estatal (todas las comunidades) | 87 |
+| **Total** | **222** |
+| Ámbito estatal (todas las comunidades) | 88 |
 | Ámbito autonómico o estatal con excepciones | 97 |
-| Ordenanzas municipales | 34 |
-| Tipo ITE | 39 |
+| Ordenanzas municipales | 37 |
+| Tipo ITE | 42 |
 | Tipo OCA | 35 |
 | Tipo revisión | 71 |
-| Tipo mantenimiento | 73 |
+| Tipo mantenimiento | 74 |
 <!-- cifras:fin -->
 
 Los datos se actualizan solos cada semana desde la base de datos de FincasAlDía

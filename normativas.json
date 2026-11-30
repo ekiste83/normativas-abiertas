@@ -1385,6 +1385,42 @@
     "riesgo_adicional": "Un depósito de gas sin mantenimiento puede tener fugas o corrosión sin detectar."
   },
   {
+    "codigo_norma": "ORD-ALCALA-HENARES-IEE-50A",
+    "nombre_inspeccion": "IEE Municipal — Alcalá de Henares (50 años)",
+    "tipo_inspeccion": "ITE",
+    "ccaa": [
+      "MADRID"
+    ],
+    "municipio": [
+      "Alcalá de Henares"
+    ],
+    "periodicidad_meses": 120,
+    "normativa_referencia": "Ordenanza de Conservación de Edificaciones en el término municipal de Alcalá de Henares (BOCM n.º 226, 22/09/2021)",
+    "articulo": "Arts. 36.a.1, 37.3, 38.6, 44.1, 46.2 y 51 y disposición transitoria de la Ordenanza; arts. 204.4 y 207.a Ley 9/2001; art. 2.2 del Decreto 103/2016",
+    "url_oficial": "https://www.bocm.es/boletin/CM_Orden_BOCM/2021/09/22/BOCM-20210922-29.PDF",
+    "sancion_min_eur": 600,
+    "sancion_max_eur": 6000,
+    "riesgo_adicional": "Si no se presenta, el Ayuntamiento ordena hacerlo en tres meses (art. 49.2); si no se cumple, puede imponer hasta tres multas coercitivas (las que se repiten para forzar a cumplir), de hasta 1.000, 2.000 y 3.000 €, y después encargarlo a costa de la comunidad (arts. 50 y 52). Sin el informe presentado en plazo, no da licencias de obra en elementos comunes, salvo las urgentes, ni ayudas municipales (art. 49.2). Si sale desfavorable y no se subsana, puede ordenar las obras y hacerlas a costa de la comunidad (art. 170 de la Ley 9/2001)."
+  },
+  {
+    "codigo_norma": "ORD-ALCOBENDAS-IEE-30A",
+    "nombre_inspeccion": "IEE Municipal — Alcobendas (30 años)",
+    "tipo_inspeccion": "ITE",
+    "ccaa": [
+      "MADRID"
+    ],
+    "municipio": [
+      "Alcobendas"
+    ],
+    "periodicidad_meses": 120,
+    "normativa_referencia": "Ordenanza reguladora del Informe de Evaluación de Edificios (IEE) y de la Inspección Técnica (ITE) de Alcobendas (BOCM n.º 46, 23/02/2018; anexos en el BOCM n.º 105, 03/05/2018)",
+    "articulo": "Arts. 2.a.1, 4.1, 5.1, 6.1, 14.3 y 20 y disposición transitoria de la Ordenanza; arts. 204.4 y 207.a Ley 9/2001; art. 2.2 y disposición transitoria primera del Decreto 103/2016",
+    "url_oficial": "https://www.bocm.es/boletin/CM_Orden_BOCM/2018/02/23/BOCM-20180223-42.PDF",
+    "sancion_min_eur": 600,
+    "sancion_max_eur": 6000,
+    "riesgo_adicional": "Si no se presenta en plazo, el Ayuntamiento ordena hacerlo en tres meses y después puede encargarlo a costa de la comunidad (arts. 18.2 y 21). Sin el informe presentado en plazo, no da licencias de obra en elementos comunes, salvo las urgentes, ni ayudas municipales (art. 18.2). Si sale desfavorable y no se hacen las obras, puede exigirlas con un plazo de dos meses y después hacerlas a costa de la comunidad (art. 19 de la ordenanza; art. 170 de la Ley 9/2001)."
+  },
+  {
     "codigo_norma": "ORD-ALGECIRAS-ITE-40A",
     "nombre_inspeccion": "ITE Municipal — Algeciras (40 años)",
     "tipo_inspeccion": "ITE",
@@ -1548,6 +1584,24 @@
     "sancion_min_eur": 600,
     "sancion_max_eur": 2999,
     "riesgo_adicional": "Si la inspección señala obras y no se hacen, puede ser infracción grave por incumplir el deber de conservación, de 3.000 a 29.999 € (arts. 161.3.f y 162.1.b LISTA). Incumplir una orden de ejecución (el ayuntamiento manda hacer las obras) es grave (art. 161.3.g) y, si hay peligro para la seguridad o la salud, muy grave, de 30.000 a 120.000 € (arts. 161.4.e y 162.1.c). Esas multas pueden subir según el valor de las obras ejecutadas, los terrenos o los daños (art. 162.1). Además, hasta diez multas coercitivas (se repiten para forzar a cumplir) de 600 a 5.000 € cada una y ejecución subsidiaria (el ayuntamiento las hace y las cobra a los propietarios; art. 144.2)."
+  },
+  {
+    "codigo_norma": "ORD-LOGRONO-ITE-30A",
+    "nombre_inspeccion": "ITE Municipal — Logroño (30 años)",
+    "tipo_inspeccion": "ITE",
+    "ccaa": [
+      "LA_RIOJA"
+    ],
+    "municipio": [
+      "Logroño"
+    ],
+    "periodicidad_meses": 60,
+    "normativa_referencia": "Ordenanza Reguladora de la Inspección Técnica de Edificios del Ayuntamiento de Logroño (BOR n.º 154, 13/12/2013)",
+    "articulo": "Arts. 1, 3.1, 8.2, 9.2, 11.1 y 15 de la Ordenanza; arts. 197.3, 218.4 y 221.1.a de la Ley 5/2006 (LOTUR)",
+    "url_oficial": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=1389385-1-PDF-473077-X",
+    "sancion_min_eur": 300,
+    "sancion_max_eur": 3000,
+    "riesgo_adicional": "Vencido el plazo, el Ayuntamiento ordena presentarla en dos meses más (art. 11.1); si no, puede imponer hasta tres multas coercitivas (las que se repiten para forzar a cumplir), de hasta 1.000, 1.500 y 2.000 € (art. 12), y hacerla a costa de la comunidad (art. 13). Quien no la presenta en plazo no puede obtener ayudas municipales para hacerla (disposición adicional segunda). Un acta presentada más de dos meses después de su fecha no vale (art. 8.3), y presentarla tarde no retrasa la siguiente, que se cuenta desde el año en que tocaba (art. 9.2). Aunque la ordenanza da hasta el 31 de diciembre, el Ayuntamiento cierra el plazo en su web unos días antes (el 21/12 en 2026). Si sale desfavorable, los servicios municipales visitan el edificio y proponen una orden de ejecución de las obras (art. 8.2)."
   },
   {
     "codigo_norma": "ORD-MADRID-AGUA-PISCINA-ESTANQUEIDAD-ANUAL",
@@ -2014,6 +2068,22 @@
     "sancion_min_eur": null,
     "sancion_max_eur": 6000000,
     "riesgo_adicional": "Sin mantenimiento, la instalación pierde rendimiento y seguridad."
+  },
+  {
+    "codigo_norma": "RD-1027-2007-RITE-IT33-MANTENIMIENTO-ACS-HASTA-70KW",
+    "nombre_inspeccion": "Mantenimiento del agua caliente central de 5 a 70 kW, sin calefacción central",
+    "tipo_inspeccion": "MANTENIMIENTO",
+    "ccaa": [
+      "TODAS"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 24,
+    "normativa_referencia": "RD 1027/2007 RITE (modif. RD 178/2021)",
+    "articulo": "RITE, art. 2.1, 26.1 y 26.6.a e IT 3.3 (tabla 3.1)",
+    "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820",
+    "sancion_min_eur": null,
+    "sancion_max_eur": 6000000,
+    "riesgo_adicional": "Sin mantenimiento, el equipo del agua caliente pierde rendimiento y seguridad."
   },
   {
     "codigo_norma": "RD-1027-2007-RITE-IT33-MANTENIMIENTO-CALDERA-MURAL-2A",
