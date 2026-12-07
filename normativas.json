@@ -278,7 +278,7 @@
     ],
     "municipio": null,
     "periodicidad_meses": 60,
-    "normativa_referencia": "Orden de 12 de abril de 1996 (Canarias), ITA 16, y Orden de 25 de mayo de 2007, art. 8 (derogadas); Decreto 134/2011, disposición transitoria primera",
+    "normativa_referencia": "Orden de 12 de abril de 1996 (Canarias), ITA 16, y Orden de 25 de mayo de 2007 (BOC n.º 119, de 15/06/2007), art. 8 (derogadas); Decreto 134/2011, disposición transitoria primera",
     "articulo": "ITA 16 de la Orden de 12/04/1996; art. 8 de la Orden de 25/05/2007; disp. derogatoria única y disp. transitoria primera del D 134/2011",
     "url_oficial": "https://www.gobiernodecanarias.org/boc/1996/053/001.html",
     "sancion_min_eur": null,
@@ -479,7 +479,7 @@
   },
   {
     "codigo_norma": "DEC-192-2023-CAT-BT-CONTRATO-FOTOVOLTAICA",
-    "nombre_inspeccion": "Contrato de mantenimiento de baja tensión con empresa mantenedora: placas solares de autoconsumo sin excedentes (Cataluña, más de 10 kW)",
+    "nombre_inspeccion": "Contrato de mantenimiento de baja tensión con empresa mantenedora: placas solares de autoconsumo (Cataluña, más de 10 kW)",
     "tipo_inspeccion": "MANTENIMIENTO",
     "ccaa": [
       "CATALUNA"
@@ -1222,7 +1222,7 @@
     "url_oficial": "https://www.euskadi.eus/bopv2/datos/2005/02/0500717a.pdf",
     "sancion_min_eur": null,
     "sancion_max_eur": null,
-    "riesgo_adicional": "Sin la visita anual, una fuga, la corrosión o un fallo de la protección catódica (la que frena la corrosión del depósito) pueden pasar desapercibidos; la inspección siguiente anota la falta de visitas como deficiencia leve."
+    "riesgo_adicional": "Sin la visita anual, una fuga, la corrosión o un fallo de la protección catódica (la que frena la corrosión del depósito) pueden pasar desapercibidos. En la inspección, un retraso de hasta un mes es deficiencia leve; si pasa del mes, puede calificarse como grave, y entonces no se suministra gas al depósito hasta corregirlo (Orden de 04/11/2004, arts. 5 y 8.3)."
   },
   {
     "codigo_norma": "ORD-11-09-2003-MURCIA-BT-MANT-GARAJE",
@@ -1660,6 +1660,24 @@
     "riesgo_adicional": null
   },
   {
+    "codigo_norma": "ORD-MOSTOLES-PISCINA-REGISTRO-DIARIO",
+    "nombre_inspeccion": "Libro de registro diario de los controles del agua de la piscina (Móstoles)",
+    "tipo_inspeccion": "REVISION",
+    "ccaa": [
+      "MADRID"
+    ],
+    "municipio": [
+      "Móstoles"
+    ],
+    "periodicidad_meses": 12,
+    "normativa_referencia": "Ordenanza Municipal Reguladora de Protección de la Salubridad Pública de Móstoles (BOCM n.º 159, 06/07/2021)",
+    "articulo": "Arts. 93, 104.1 y 104.2",
+    "url_oficial": "https://www.bocm.es/boletin/CM_Orden_BOCM/2021/07/06/BOCM-20210706-59.PDF",
+    "sancion_min_eur": 0,
+    "sancion_max_eur": 15025.3,
+    "riesgo_adicional": null
+  },
+  {
     "codigo_norma": "ORD-OURENSE-IEE-30A",
     "nombre_inspeccion": "Informe de evaluación del edificio — Ourense (desde 30 años)",
     "tipo_inspeccion": "ITE",
@@ -1935,8 +1953,8 @@
     "municipio": null,
     "periodicidad_meses": 12,
     "normativa_referencia": "Decreto 140/2009, de 11 de noviembre (Reglamento Técnico-Sanitario de Piscinas de Uso Colectivo)",
-    "articulo": "Arts. 2, 3, 4.1, 16, 19, 26, 29 y anexo IX del D 140/2009; arts. 150 y 152 de la Ley 7/2019",
-    "url_oficial": "https://sede.asturias.es/bopa/2009/11/30/2009-27117.pdf",
+    "articulo": "Arts. 2, 3, 4.1, 16, 19, 22.4, 26, 29 y anexo IX del D 140/2009; arts. 150 y 152 de la Ley 7/2019",
+    "url_oficial": "https://miprincipado.asturias.es/bopa/2009/11/30/2009-27117.pdf",
     "sancion_min_eur": 3001,
     "sancion_max_eur": 60000,
     "riesgo_adicional": "El agua mal tratada puede transmitir infecciones a los bañistas."
@@ -1968,7 +1986,7 @@
     "periodicidad_meses": 12,
     "normativa_referencia": "Decreto 72/2008 mod. por Decreto 56/2009",
     "articulo": "Arts. 2.2, 3.1, 16.1, 21, 22-25 y 29-30 del D 72/2008",
-    "url_oficial": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=154619",
+    "url_oficial": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=139989",
     "sancion_min_eur": null,
     "sancion_max_eur": 15000,
     "riesgo_adicional": "El agua mal tratada puede transmitir infecciones a los bañistas."
@@ -2047,7 +2065,7 @@
     "municipio": null,
     "periodicidad_meses": 12,
     "normativa_referencia": "Decreto 32/2003 mod. por Decreto 208/2004",
-    "articulo": "Arts. 4, 20, 28, 33, 35, 36, 37, 43.3 y 46 del D 32/2003; arts. 36 y 37 de la Ley 8/1997; arts. 113, 115.3.m y 116 de la Ley 13/2023",
+    "articulo": "Arts. 4, 20, 28, 33, 35, 36.2.e, 37, 43.3 y 46 del D 32/2003; arts. 36 y 37 de la Ley 8/1997; arts. 113, 115.3.m y 116 de la Ley 13/2023",
     "url_oficial": "https://www.euskadi.eus/contenidos/decreto/bopv200302659/es_def/index.shtml",
     "sancion_min_eur": null,
     "sancion_max_eur": 60000,
@@ -2968,7 +2986,7 @@
       "TODAS"
     ],
     "municipio": null,
-    "periodicidad_meses": 240,
+    "periodicidad_meses": 120,
     "normativa_referencia": "RD 513/2017, Reglamento de instalaciones de protección contra incendios (RIPCI), en la redacción del RD 164/2025",
     "articulo": "Anexo II, sección 2.ª, último párrafo (tras la tabla III); disposición transitoria sexta.b del RD 164/2025",
     "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-6606",
@@ -2994,7 +3012,7 @@
   },
   {
     "codigo_norma": "RD-552-2019-RSIF-CONTRATO-NIVEL2",
-    "nombre_inspeccion": "Contrato de mantenimiento suscrito con una empresa habilitada (instalación frigorífica de nivel 2, o bomba de calor o enfriadora compacta de agua)",
+    "nombre_inspeccion": "Contrato de mantenimiento suscrito con una empresa habilitada (instalación frigorífica, o bomba de calor o enfriadora compacta de agua)",
     "tipo_inspeccion": "MANTENIMIENTO",
     "ccaa": [
       "TODAS"
@@ -3041,8 +3059,24 @@
     "riesgo_adicional": "La inspección comprueba que se han hecho las revisiones y los controles de fugas obligatorios y la documentación del equipo (RSIF, IF-14, 3.1)."
   },
   {
+    "codigo_norma": "RD-552-2019-RSIF-IF14-INSPECCION-OCA-1A",
+    "nombre_inspeccion": "Inspección de la instalación frigorífica por organismo de control cada año (5.000 toneladas de CO2 equivalente o más)",
+    "tipo_inspeccion": "OCA",
+    "ccaa": [
+      "TODAS"
+    ],
+    "municipio": null,
+    "periodicidad_meses": 12,
+    "normativa_referencia": "RD 552/2019, Reglamento de seguridad para instalaciones frigoríficas (RSIF)",
+    "articulo": "RD 552/2019, art. 26.3; IF-14, apdos. 3.1 y 3.2; art. 18.m",
+    "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-15228#ii-14",
+    "sancion_min_eur": null,
+    "sancion_max_eur": 6000000,
+    "riesgo_adicional": "La inspección comprueba que se han hecho las revisiones y los controles de fugas obligatorios y la documentación del equipo (RSIF, IF-14, 3.1)."
+  },
+  {
     "codigo_norma": "RD-552-2019-RSIF-IF14-INSPECCION-OCA-2A",
-    "nombre_inspeccion": "Inspección de la instalación frigorífica por organismo de control cada 2 años (500 toneladas de CO2 equivalente o más)",
+    "nombre_inspeccion": "Inspección de la instalación frigorífica por organismo de control cada 2 años (de 500 a menos de 5.000 toneladas de CO2 equivalente)",
     "tipo_inspeccion": "OCA",
     "ccaa": [
       "TODAS"
